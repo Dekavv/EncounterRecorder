@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: EncounterRecorder
+## Notes: Records everything that happens in a fight (spells, auras, stacks, boss texts, health) and summarizes NPC abilities for encounter testing.
+## Version: 1.0.0
+## SavedVariables: EncounterRecorderDB
+Locales.lua
+EncounterRecorder.lua
